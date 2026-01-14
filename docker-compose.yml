@@ -1,0 +1,13 @@
+services:
+  gmail-automation:
+    build: .
+    container_name: gmail-sheets-automation
+    volumes:
+      # Mount credentials for OAuth tokens
+      - ./credentials:/app/credentials
+      # Persist processed email state
+      - ./data:/app/data
+      # Access logs from host
+      - ./logs:/app/logs
+    # Uncomment for scheduled runs with cron
+    # restart: unless-stopped
