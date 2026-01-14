@@ -28,14 +28,10 @@ SHEETS_SCOPES = ['https://www.googleapis.com/auth/spreadsheets']
 ALL_SCOPES = GMAIL_SCOPES + SHEETS_SCOPES
 
 # Google Sheets configuration
-# Replace with your actual Sheet ID from the URL:
-# https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/edit
 SPREADSHEET_ID = '1vCwdGQ0B8DRBO4qTqVILF8R5rqSFuNKBV9mqrJIz5_k'
 SHEET_RANGE = 'Sheet1!A:D'  # Columns: From, Subject, Date, Content
 
 # Email filtering (optional)
-# Set to None to process all emails, or specify a pattern
-# Examples: 'Invoice', 'Order Confirmation', None
 SUBJECT_FILTER = None
 
 # Retry configuration
